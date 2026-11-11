@@ -25,7 +25,8 @@ Try the chatbot here: [ChatBot Live Demo](https://khaledcherfouhi2006-maker.gith
 
 ## 📸 Screenshot
 
-The application features a chat interface where users can send messages and interact with the chatbot.
+<img width="1920" height="930" alt="Screenshot From 2026-11-11 11-18-40" src="https://github.com/user-attachments/assets/6eee6cd0-2df9-40f6-9066-aeba34ea7ba8" />
+
 
 ## 📦 Installation
 
